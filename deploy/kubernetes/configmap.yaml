@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: df-deployflow-node-express-fixture-74deeda19f804636-config
+  namespace: deployflow-test
+  labels:
+    app.kubernetes.io/name: df-deployflow-node-express-fixture-74deeda19f804636
+    app.kubernetes.io/managed-by: deployflow
+    app.kubernetes.io/instance: 74deeda1-9f80-4636-85b1-2e3707b1ea2f
+data:
+  PORT: '4587'
+  HOST: 0.0.0.0
+  NODE_ENV: production
